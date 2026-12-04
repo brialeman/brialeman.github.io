@@ -1,20 +1,48 @@
----
-layout: default
-title: Home
-permalink: /
----
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Bri Aleman</title>
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <link rel="icon" type="image/png" href="/assets/images/blackhole_icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pulstar&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <div class="bg-image" aria-hidden="true"></div>
+  <div class="bg-glass" aria-hidden="true"></div>
+
+  <header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/">Bri Aleman</a>
+
+    <nav class="nav">
+      <a class="nav-link" href="/#aboutme">About Me</a>
+      <a class="nav-link" href="/#research">Research</a>
+      <a class="nav-link" href="/#cv">CV</a>
+      <a class="nav-link" href="/application-materials/">Application Materials</a>
+      <a class="nav-link" href="/#contact">Contact</a>
+    </nav>
+  </div>
+  </header>
 
 
-<section id="home" class="hero">
+<main class="container">
+  <section id="home" class="hero">
   <div class="container hero-inner">
     <div class="hero-text">
-      <h1>Bri Aleman</h1>
-      <p>Computational Astrophysics Student</p>
+      <h1>Bri Aleman <span class="subtext">they/them</span> 
+      </h1> 
+      <p>Astrophysics Ph.D. Student</p>
     </div>
 
     <div class="hero-image">
       <img
-        src="{{ '/assets/images/me.jpg' | relative_url }}"
+        src="/assets/images/me.jpg"
         alt="me">
     </div>
   </div>
@@ -27,15 +55,18 @@ permalink: /
     <div class="grid">
       <div class="col-7">
         <p>
-          Welcome to my website! I am interested in using gravitational waves and general-relativistic magnetohydrodynamic simulations
-          to understand the properties of black holes, neutron stars, and their mergers. I have <a href="assets/images/dogs.jpg" style="text-decoration: none;">two dogs</a> and a <a href="assets/images/cat.jpg" style="text-decoration: none;">cat</a>, and I am a proud
-          advocate for diversity and accessibility in STEM. I will be starting my Ph.D. in Physics at Washington State University in Fall 2026.
+          Welcome to my website! 
+        </p>
+        <p>
+          I use gravitational waves and general-relativistic MHD simulations
+          to understand the properties of black holes, neutron stars, and their mergers with the astrophysics group at Washington State University. I have <a href="assets/images/dogs.jpg" style="text-decoration: none;">two dogs</a> and a <a href="assets/images/cat.jpg" style="text-decoration: none;">cat</a>, and I am a proud
+          advocate for diversity and accessibility in STEM.
         </p>
       </div>
       <div class="col-5">
         <div class="card">
           <h3>Current Affiliation</h3>
-          <p>Department of Physics and Astronomy, CSU Northridge</p>
+          <p>Department of Physics and Astronomy, Washington State University</p>
         </div>
       </div>
     </div>
@@ -52,7 +83,7 @@ permalink: /
         <span class="meta">Pennsylvania State University</span>
       </div>
       <div class="item">
-        <div class="meta">June 2024 – Present</div>
+        <div class="meta">June 2024 – June 2026</div>
         <strong>Research Assistant - LIGO</strong><br>
         <span class="meta">California Institute of Technology</span>
       </div>
@@ -76,10 +107,10 @@ permalink: /
       </div>
 
       <div class="card" style="grid-column: span 6;">
-        <h3>OmegaNeuron: Applying GravitySpy Similarity Methods to the Search for LIGO Glitch Witnesses</h3>
+        <h3>Applying GravitySpy Similarity Methods to the Search for LIGO Glitch Witnesses</h3>
         <p>
           I work on identifying transient noise in LIGO data, using data analysis and machine-learning tools to improve 
-          how these noise sources are found. Read about it <a href="https://arxiv.org/abs/2602.23460">here!</a>
+          how these noise sources are found. Read about it <a href="https://doi.org/10.1103/p9mm-1hhj">here!</a>
         </p>
         <div class="pills">
           <span class="pill">Detector Characterization</span><span class="pill">Glitch Detection</span>
@@ -93,7 +124,7 @@ permalink: /
   <div class="container">
     <h2>CV</h2>
     <iframe
-      src="{{ '/assets/bri_CV.pdf' | relative_url }}"
+      src="/assets/bri_CV.pdf"
       width="85%"
       height="450px"
       style="border: none;"
@@ -108,16 +139,27 @@ permalink: /
 
     <div class="contact-icons">
       <a href="https://github.com/brialeman">
-        <img src="{{ '/assets/images/github.svg' | relative_url }}" alt="GitHub">
+        <img src="/assets/images/github.svg" alt="GitHub">
       </a>
 
       <a href="https://linkedin.com/in/bri-aleman" aria-label="LinkedIn">
-        <img src="{{ '/assets/images/linkedin.svg' | relative_url }}" alt="LinkedIn">
+        <img src="/assets/images/linkedin.svg" alt="LinkedIn">
       </a>
 
       <a href="mailto:baleman003@gmail.com" aria-label="Email">
-        <img src="{{ '/assets/images/email.svg' | relative_url }}" alt="Email">
+        <img src="/assets/images/email.svg" alt="Email">
       </a>
     </div>
   </div>
 </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <small>2026 Bri Aleman</small>
+  </div>
+</footer>
+
+</body>
+</html>
